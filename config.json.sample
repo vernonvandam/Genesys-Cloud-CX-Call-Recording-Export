@@ -1,0 +1,18 @@
+{
+  "GENESYS_CLOUD_CLIENT_ID": "your-client-id",
+  "GENESYS_CLOUD_CLIENT_SECRET": "your-client-secret",
+  "GENESYS_CLOUD_REGION": "ap_southeast_2",
+  "EMAIL_ADDRESSES": [
+    "email1@youremail.com",
+    "email2@youremail.com",
+    "email3@youremail.com",
+    "email4@youremail.com"
+  ],
+  "QUEUE_NAMES": [
+    "queue_1",
+    "queue_1",
+    "queue_1"
+  ],
+  "INTERVAL": "2024-09-01T14:00:00/2024-09-09T13:59:59"
+  "DELETE_DAYS_IN_FUTURE": 20
+}
